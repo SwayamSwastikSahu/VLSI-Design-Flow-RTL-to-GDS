@@ -1,0 +1,3 @@
+Sum is : 60
+Product is : 500
+

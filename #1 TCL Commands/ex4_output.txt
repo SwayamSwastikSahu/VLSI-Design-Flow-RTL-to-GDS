@@ -1,0 +1,10 @@
+ex1.tcl
+ex1_output.txt
+ex2.tcl
+ex2_output.txt
+ex3.tcl
+ex3_output.txt
+ex4.tcl
+ex4_output.txt
+input.txt
+/home/swayam/VLSI_RTL_TO_GDS/tut2
